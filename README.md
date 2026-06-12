@@ -1,6 +1,7 @@
 # IPL Batters Performance Analysis Dashboard
 
 This project analyzes the batting performance of IPL players using Tableau. The dashboard provides insights into runs scored, boundary-hitting ability, dismissal patterns, and scoring consistency.
+The original dataset contains **463 records**. For the purpose of data analysis and visualization, a subset of **100 records** used. 
 
 ## Tools Used
 -Tableau Public
